@@ -1,12 +1,12 @@
 {
  "maroonbells": {
   "4675333001": {
-   "demand_pct": 0.006,
-   "samples": 173
+   "demand_pct": 0.005,
+   "samples": 204
   },
   "4675333002": {
    "demand_pct": 0.0,
-   "samples": 316
+   "samples": 347
   },
   "4675333003": {
    "demand_pct": 0.0,
@@ -14,7 +14,7 @@
   },
   "4675333004": {
    "demand_pct": 0.0,
-   "samples": 331
+   "samples": 347
   },
   "4675333005": {
    "demand_pct": 0.0,
@@ -34,7 +34,7 @@
   },
   "4675333009": {
    "demand_pct": 0.0,
-   "samples": 219
+   "samples": 235
   },
   "4675333010": {
    "demand_pct": 0.0,
@@ -46,7 +46,7 @@
   },
   "4675333012": {
    "demand_pct": 0.0,
-   "samples": 158
+   "samples": 189
   },
   "4675333013": {
    "demand_pct": 0.0,
@@ -58,7 +58,7 @@
   },
   "4675333015": {
    "demand_pct": 0.0,
-   "samples": 158
+   "samples": 189
   },
   "4675333016": {
    "demand_pct": 0.0,
@@ -70,7 +70,7 @@
   },
   "4675333018": {
    "demand_pct": 0.0,
-   "samples": 189
+   "samples": 205
   },
   "4675333019": {
    "demand_pct": 0.0,
@@ -94,7 +94,7 @@
   },
   "4675333024": {
    "demand_pct": 0.0,
-   "samples": 282
+   "samples": 313
   },
   "4675333025": {
    "demand_pct": 0.0,
@@ -106,11 +106,11 @@
   },
   "4675333027": {
    "demand_pct": 0.0,
-   "samples": 366
+   "samples": 397
   },
   "4675333028": {
    "demand_pct": 0.0,
-   "samples": 188
+   "samples": 219
   },
   "4675333029": {
    "demand_pct": 0.0,
@@ -126,7 +126,7 @@
   },
   "4675333032": {
    "demand_pct": 0.0,
-   "samples": 221
+   "samples": 237
   },
   "4675333033": {
    "demand_pct": 0.0,
@@ -134,7 +134,7 @@
   },
   "4675333034": {
    "demand_pct": 0.0,
-   "samples": 191
+   "samples": 222
   },
   "4675333035": {
    "demand_pct": 0.0,
@@ -150,7 +150,7 @@
   },
   "4675333038": {
    "demand_pct": 0.0,
-   "samples": 251
+   "samples": 267
   },
   "4675333039": {
    "demand_pct": 0.0,
@@ -162,7 +162,7 @@
   },
   "4675333041": {
    "demand_pct": 0.0,
-   "samples": 330
+   "samples": 361
   },
   "4675333042": {
    "demand_pct": 0.0,
@@ -174,7 +174,7 @@
   },
   "4675333044": {
    "demand_pct": 0.0,
-   "samples": 316
+   "samples": 347
   },
   "4675333045": {
    "demand_pct": 0.0,
@@ -190,7 +190,7 @@
   },
   "4675333048": {
    "demand_pct": 0.0,
-   "samples": 345
+   "samples": 376
   },
   "4675333049": {
    "demand_pct": 0.0,
